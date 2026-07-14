@@ -2,10 +2,10 @@
 
 A fully custom, feature-rich music player built with **HTML, CSS, and Vanilla JavaScript**. No frameworks, no libraries for logic — just clean, hand-crafted code with a premium streaming-app feel.
 
-![Melo Interface Preview](https://placehold.co/800x450/121214/1ed760?text=Melo+Music+Player+Preview)
+![Melo Interface Preview](assets/image/preview.png)
 
 [![Live Demo](https://img.shields.io/badge/Demo-Live%20Preview-brightgreen?style=for-the-badge&logo=netlify)](https://codealpha-music-playe.netlify.app)
-![Status](https://img.shields.io/badge/Status-Complete-brightgreen?style=for-the-badge)
+[![Status](https://img.shields.io/badge/Status-Complete-brightgreen?style=for-the-badge)](https://github.com/FarwaBatool-FH/CodeAlpha_MusicPlayer)
 
 ---
 
